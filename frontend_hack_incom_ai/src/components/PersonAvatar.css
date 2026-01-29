@@ -1,0 +1,83 @@
+.avatar-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 300px;
+    margin: 0;
+    border: 4px solid #e5e7eb;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    background: white;
+    padding: 12px;
+    overflow: visible;
+}
+
+.avatar-svg-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.avatar-svg {
+    width: 100%;
+    height: 100%;
+    transform: scale(1.12);
+    transform-origin: center;
+}
+
+.avatar-status {
+    text-align: center;
+    margin-top: 6px;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 1.5s infinite;
+}
+
+.status-happy {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 2px solid #22c55e;
+}
+.status-happy .status-dot {
+    background-color: #22c55e;
+}
+
+.status-neutral {
+    background-color: #fef9c3;
+    color: #92400e;
+    border: 2px solid #f59e0b;
+}
+.status-neutral .status-dot {
+    background-color: #f59e0b;
+}
+
+.status-sad {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 2px solid #ef4444;
+}
+.status-sad .status-dot {
+    background-color: #ef4444;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
